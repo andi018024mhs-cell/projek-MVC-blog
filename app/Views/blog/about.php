@@ -86,7 +86,7 @@
                                      style="width: 80px; height: 80px; color: white; font-size: 32px;">
                                     <i class="fas fa-user"></i>
                                 </div>
-                                <h5>John Doe</h5>
+                                <h5>Andi </h5>
                                 <p class="text-muted small">Founder & Editor</p>
                                 <p class="small">Ahli dalam web development dan framework PHP</p>
                             </div>
@@ -98,7 +98,7 @@
                                      style="width: 80px; height: 80px; color: white; font-size: 32px;">
                                     <i class="fas fa-user"></i>
                                 </div>
-                                <h5>Jane Smith</h5>
+                                <h5>komarudin</h5>
                                 <p class="text-muted small">Content Writer</p>
                                 <p class="small">Spesialis dalam tutorial dan dokumentasi teknis</p>
                             </div>
@@ -110,7 +110,7 @@
                                      style="width: 80px; height: 80px; color: white; font-size: 32px;">
                                     <i class="fas fa-user"></i>
                                 </div>
-                                <h5>Bob Johnson</h5>
+                                <h5>Annas</h5>
                                 <p class="text-muted small">Content Writer</p>
                                 <p class="small">Fokus pada keamanan dan best practice programming</p>
                             </div>
@@ -122,7 +122,7 @@
                                      style="width: 80px; height: 80px; color: white; font-size: 32px;">
                                     <i class="fas fa-user"></i>
                                 </div>
-                                <h5>Alice Brown</h5>
+                                <h5>Karolus</h5>
                                 <p class="text-muted small">Security Expert</p>
                                 <p class="small">Ahli dalam keamanan aplikasi dan cybersecurity</p>
                             </div>

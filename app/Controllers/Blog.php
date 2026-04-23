@@ -22,7 +22,7 @@ class Blog extends Controller
         [
             'id' => 2,
             'title' => 'Memahami Arsitektur MVC',
-            'author' => 'Jane Smith',
+            'author' => 'Komar',
             'date' => '2026-01-20',
             'content' => 'Arsitektur MVC (Model-View-Controller) adalah pola desain yang membagi aplikasi menjadi tiga komponen utama. Mari kita pelajari masing-masing komponen secara mendalam.',
             'excerpt' => 'Pahami konsep Model, View, dan Controller dalam pengembangan web...',
@@ -31,7 +31,7 @@ class Blog extends Controller
         [
             'id' => 3,
             'title' => 'Best Practice dalam Database Query',
-            'author' => 'Karolus',
+            'author' => 'Annas',
             'date' => '2026-02-01',
             'content' => 'Ketika bekerja dengan database, penting untuk mengikuti best practice agar kode tetap aman dan efisien. Artikel ini membahas teknik query database yang optimal.',
             'excerpt' => 'Tingkatkan performa aplikasi dengan teknik database query yang tepat...',
@@ -40,7 +40,7 @@ class Blog extends Controller
         [
             'id' => 4,
             'title' => 'Keamanan Web: Mencegah XSS dan SQL Injection',
-            'author' => 'Komarudin',
+            'author' => 'Rolan',
             'date' => '2026-02-05',
             'content' => 'Keamanan adalah prioritas utama dalam pengembangan web. Artikel ini membahas cara mencegah serangan XSS (Cross-Site Scripting) dan SQL Injection.',
             'excerpt' => 'Lindungi aplikasi web Anda dari serangan cyber yang umum...',
